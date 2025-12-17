@@ -1,0 +1,25 @@
+v1 = 1
+print('v1 value is =', v1, 'and v1 type is', type(v1))
+
+v1 = 5
+print('v1 value is =', v1, 'and v1 type is', type(v1))
+
+v3 = 0.2
+print('v3 value is =', v3, 'and v3 type is', type(v3))
+
+v3 = 3.3
+print('v3 value is =', v3, 'and v3 type id', type(v3))
+
+v4 = 'text'
+print('v4 value is =', v4, 'and v4 type is', type(v4))
+
+v4 = 'Abhishek'
+print('v4 value is =', v4, 'and v4 type is', type (v4))
+
+v5 = True
+print('v5 value is =', v5, 'and v5 type is', type(v5))
+
+v5 = False
+print('v5 value is =', v5, 'and v5 type is', type(v5))
+
+
